@@ -1,0 +1,11 @@
+name = "RegisterACEpackages"
+uuid = "2b71bbc9-76cd-44e0-a375-4093bd134cf3"
+authors = ["MatthiasSachs <e.matthias.sachs@gmail.com>"]
+version = "0.1.0"
+
+[deps]
+LocalRegistry = "89398ba2-070a-4b16-a995-9893c55d93cf"
+
+[compat]
+LocalRegistry = "0.5.7"
+julia = "1.11"
